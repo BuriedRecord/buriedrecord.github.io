@@ -1,2 +1,8 @@
 body{font-family:Georgia,serif;max-width:720px;margin:40px auto;padding:0 20px;background:#141414;color:#e8e2d4;line-height:1.6}
 h1,h2{color:#d4af37}a{color:#d4af37}footer{margin-top:48px;font-size:.9em;opacity:.8}
+h3{color:#e8e2d4;margin-bottom:.2em}
+.kicker{text-transform:uppercase;letter-spacing:.12em;font-size:.8em;opacity:.7;margin-bottom:0}
+ul.sources{list-style:none;padding:0}ul.sources li{margin:0 0 1.1em;padding-left:14px;border-left:2px solid #3a3326}
+ul.sources .note{display:block;font-size:.92em;opacity:.85}
+.disclosure{font-size:.9em;border:1px solid #3a3326;padding:10px 14px;opacity:.9}
+.videos a{font-weight:bold}
