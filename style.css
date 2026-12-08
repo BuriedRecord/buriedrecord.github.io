@@ -57,7 +57,7 @@ main{padding:28px 0 56px}
 .about p{max-width:720px;color:#d0c9b8}
 /* footer */
 .site-footer{border-top:1px solid var(--line);background:#0b0a08;padding:36px 0 20px;font-size:.92rem}
-.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:28px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:28px}
 .site-footer h4{font-family:var(--sans);text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;color:var(--gold);margin:6px 0 10px;font-weight:600}
 .site-footer .footer-grid a:not(.brand){display:block;color:var(--muted);text-decoration:none;margin:4px 0;word-break:break-word}.site-footer a:not(.brand):hover{color:var(--gold)}
 .copyright{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem}
