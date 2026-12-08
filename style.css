@@ -87,3 +87,5 @@ body{min-height:100vh;display:flex;flex-direction:column}main{flex:1;width:100%}
 .vl-actions{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
 .vl-actions .more{text-decoration:none}
 @media (max-width:700px){.vlist li{gap:12px;padding:8px 12px 8px 8px}.vlist img{width:45px;height:80px}.vl-title{font-size:1rem}.card-actions{flex-wrap:wrap}}
+.card-actions{display:flex;align-items:center;gap:18px;justify-content:flex-start}
+.watch-link{position:relative;z-index:2;text-decoration:none}.watch-link:hover{color:var(--gold2)}
