@@ -73,3 +73,17 @@ main{padding:28px 0 56px}
 }
 body{min-height:100vh;display:flex;flex-direction:column}main{flex:1;width:100%}
 @media (max-width:700px){.footer-grid{grid-template-columns:1fr}.site-footer .footer-grid a:not(.brand){word-break:normal}}
+.card{position:relative}.card-link{position:absolute;inset:0;z-index:1}
+.card-actions{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.watch-btn{position:relative;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;background:var(--gold);color:#16130c;font-family:var(--sans);font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
+.watch-btn:hover{background:var(--gold2);color:#16130c}
+.soon{font-family:var(--sans);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.vlist{list-style:none;padding:0;margin:24px 0;display:grid;gap:10px}
+.vlist li{display:flex;align-items:center;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 16px 10px 10px}
+.vlist li:hover{border-color:#4a3f28}
+.vlist img{width:54px;height:96px;object-fit:cover;border-radius:6px}
+.vl-main{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+.vl-title{color:var(--text);text-decoration:none;font-size:1.12rem}.vl-title:hover{color:var(--gold)}
+.vl-actions{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.vl-actions .more{text-decoration:none}
+@media (max-width:700px){.vlist li{gap:12px;padding:8px 12px 8px 8px}.vlist img{width:45px;height:80px}.vl-title{font-size:1rem}.card-actions{flex-wrap:wrap}}
