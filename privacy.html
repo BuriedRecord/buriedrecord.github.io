@@ -8,7 +8,6 @@
 <link rel="icon" type="image/png" sizes="64x64" href="assets/logo-64.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css?v=aa1cb4fb">
 <link rel="preload" href="assets/fonts/editorial.woff2" as="font" type="font/woff2" crossorigin>
-<script data-goatcounter="https://buriedrecord.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head><body>
 <a class="skip-link" href="#content">Skip to content</a>
 <header class="site-header"><div class="wrap">
@@ -16,14 +15,37 @@
 <nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="sources/">Archive</a><a class="icon" href="https://www.youtube.com/@BuriedRecordShorts" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a><a class="icon" href="https://www.tiktok.com/@buriedrecordshorts" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6a8 8 0 0 0 4.7 1.5V6.7a4.7 4.7 0 0 1-4.7-4.7z"/></svg></a></nav>
 </div></header>
 <main class="wrap" id="content" tabindex="-1">
-<article class="legal"><h1>Privacy Policy</h1><p>Last updated: 9 December 2026</p>
-<p>This policy covers Buried Record Publisher ("the app"), an internal tool operated by NorthReel Studios (contact: northreelstudios@gmail.com).</p>
-<h2>Who uses the app</h2><p>The app is used only by the owner of the Buried Record YouTube channel. It is not offered to the public.</p>
-<h2>What data the app accesses</h2><p>With the owner's permission through Google OAuth, the app uses YouTube API Services to upload videos to the owner's channel, set video details (title, description, tags, privacy, scheduling, thumbnails and content disclosures), and read the channel's own video list, statistics and YouTube Analytics reports.</p>
-<h2>How data is used and stored</h2><p>The data is used only to publish the channel's own videos and to review how they perform. OAuth tokens are stored privately and are not shared. Analytics are kept only as aggregate numbers per video. The app does not collect personal data about viewers or other users and does not sell or share any data with third parties.</p>
-<h2>YouTube and Google</h2><p>The app uses YouTube API Services. By using it you are also bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-<h2>Revoking access</h2><p>Access can be revoked at any time at <a href="https://security.google.com/settings/security/permissions">Google security settings</a>. Stored tokens are then deleted on request or within 30 days.</p>
-<h2>This website</h2><p>buriedrecord.github.io counts page visits with GoatCounter, a privacy-friendly counter that sets no cookies and stores no personal data. It records only the page, the referring site, the browser type, screen size and country, in aggregate. No data is sold or shared.</p><h2>Contact</h2><p>northreelstudios@gmail.com</p>
+<article class="legal"><h1>Privacy Policy</h1><p>Policy version: 14 December 2026</p>
+<p>Eyvind Hilding Eikeng, operating under the NorthReel Studios brand, is the data controller for the public Buried Record website and Buried Record Publisher, the private tool used to publish our videos. This notice explains how we handle publishing, analytics and website data.</p>
+
+<h2>Publishing today</h2>
+<p>With the channel owner’s approval, the publisher uses YouTube API Services and Google OAuth to upload and schedule the owner’s videos, manage titles, descriptions, tags, visibility, thumbnails, disclosures and playlists, and check channel and publication details. Buffer schedules approved TikTok videos and their captions. Our private Claude workspace supports these publishing workflows. We keep publishing grants and credentials private and use them only for their approved purpose.</p>
+
+<h2>Analytics today</h2>
+<p>We paused the legacy analytics jobs and disconnected data from the former private dashboard. That workflow used aggregate YouTube, TikTok and website statistics. The owner can view reports directly in YouTube Studio and TikTok Studio. Google and TikTok manage those reports under their own terms and privacy notices. We are resolving any remaining legacy copies under the retention and deletion procedure below.</p>
+
+<h2>Planned analytics and private dashboard</h2>
+<p>Automated analytics collection and the Buried Record Intelligence dashboard are not active. If separately approved, a GitHub Actions collector will use a dedicated read-only Google OAuth grant to read the owner’s channel and video identifiers, publication status, aggregate counters and YouTube Analytics reports such as views, engagement and audience retention. It will start with fresh measurements and exclude legacy data and Buffer analytics. If website statistics collection resumes under a separate decision, the collector may also read authorized aggregate statistics from GoatCounter. We use these measurements to understand how our episodes and website perform. We do not collect individual viewer profiles or use analytics for personalized advertising.</p>
+<p>The planned collector would use scoped credentials from Google Cloud Secret Manager and keep checkpoints and exports in private Cloudflare R2 storage configured for the EU. Healthchecks.io would receive job-status signals without analytics payloads. Private dashboard delivery, if separately authorized, would use Cloudflare Access and a private Cloudflare Worker to restrict dashboard access to the channel owner. Cloudflare would process the owner’s sign-in identity and access events to enforce that restriction. Private analytics and credentials stay out of GitHub Pages, public files and public dashboards. Service providers process information to deliver the services described here. We do not sell analytics data.</p>
+
+<h2>Retention and deletion</h2>
+<p>When the collector is active, it will keep YouTube observations in the working dataset for up to 26 days. It will keep at most two private recovery generations for up to 48 hours each. We will remove data that expires or must be withdrawn, verify removal from the storage we control and prevent restoration or reimport of withdrawn analytics. Storage expiry rules back up active cleanup. We refresh or delete other YouTube API data within 30 days where YouTube requires it. We keep authorizations only for as long as needed for the approved purpose.</p>
+<p>We track any remaining legacy snapshots and working copies by location and responsibility. We remove controlled copies when required and verify the result. For history or backups held by a service provider, we use its supported deletion or expiry procedure and track the outcome separately. Use YouTube’s or TikTok’s own controls to manage videos, account data and other records held by those providers.</p>
+
+<h2>How we handle personal data</h2>
+<p>Where data protection law applies, we use limited personal information as necessary for our legitimate interests in operating and securing the website and publishing service. The channel owner separately authorizes access to channel data. Where the law requires consent, you can withdraw it. We also process information when needed to comply with legal obligations, including responding to privacy requests. We retain related correspondence only as long as needed to resolve the request and meet applicable obligations.</p>
+<p>Some providers may process limited information outside the European Economic Area. Where European data protection law applies, an applicable adequacy decision or other valid safeguard, such as European Commission standard contractual clauses, is required for such a transfer. You can contact us for information about the safeguards applicable to your data and how to obtain a copy.</p>
+
+<h2>Withdrawal and privacy rights</h2>
+<p>To withdraw an authorization, ask for deletion or raise a privacy concern, email <a href="mailto:northreelstudios@gmail.com">northreelstudios@gmail.com</a> and tell us which access or data the request concerns. You can also revoke a Google grant in <a href="https://security.google.com/settings/security/permissions">Google Account permissions</a>. When you withdraw access through us, we revoke the affected YouTube authorization immediately. We delete affected YouTube API data as soon as possible and within seven calendar days of a direct deletion request or a withdrawal made through us. When you revoke access through Google Account settings, we delete the affected data as soon as possible and within 30 calendar days of revocation.</p>
+<p>Where data protection law applies, you can ask to access or correct personal data, request erasure or restriction, object to certain processing and request portability where applicable. We may ask for enough information to verify and respond to your request. You can also <a href="https://www.datatilsynet.no/en/about-us/contact-us/how-to-complain-to-the-norwegian-dpa/">complain to the Norwegian Data Protection Authority</a> or contact your local supervisory authority.</p>
+
+<h2>Website hosting and external links</h2>
+<p>GitHub Pages hosts this public website. GitHub logs visitor IP addresses for security purposes under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>. The site has paused its browser-based <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a> statistics. Historical aggregate statistics are subject to their own retention and deletion review. Affiliate links still take you to the partner website, where the partner handles visits and purchases under its own privacy notice.</p>
+
+<h2>YouTube and Google</h2>
+<p>Buried Record Publisher uses YouTube API Services. By using the publisher you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2>Contact</h2><p>Eyvind Hilding Eikeng · <a href="mailto:northreelstudios@gmail.com">northreelstudios@gmail.com</a></p>
 </article>
 </main>
 <footer class="site-footer"><div class="wrap footer-grid">
