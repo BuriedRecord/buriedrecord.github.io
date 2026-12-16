@@ -9,8 +9,8 @@
 <link rel="icon" type="image/png" sizes="64x64" href="../assets/logo-64.png?v=gateway">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/logo-192.png?v=gateway">
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png?v=gateway">
-<link rel="stylesheet" href="../style.css?v=41ce17c4">
-<link rel="preload" href="../assets/fonts/editorial.woff2" as="font" type="font/woff2" crossorigin><script defer src="../archive.js?v=a3a8deee"></script>
+<link rel="stylesheet" href="../style.css?v=99b44a9f">
+<link rel="preload" href="../assets/fonts/editorial.woff2" as="font" type="font/woff2" crossorigin><script defer src="../archive.js?v=710ee162"></script>
 </head><body>
 <a class="skip-link" href="#content">Skip to content</a>
 <header class="site-header"><div class="wrap">
@@ -18,11 +18,18 @@
 <nav class="nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../sources/" aria-current="page">Archive</a><a class="icon" href="https://www.youtube.com/@BuriedRecordShorts" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a><a class="icon" href="https://www.tiktok.com/@buriedrecordshorts" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6a8 8 0 0 0 4.7 1.5V6.7a4.7 4.7 0 0 1-4.7-4.7z"/></svg></a></nav>
 </div></header>
 <main class="wrap" id="content" tabindex="-1">
-<section class="archive-intro"><p class="eyebrow">The archive</p>
-<h1>The evidence behind every story.</h1>
-<p class="lead">Find an episode, check the historical sources and see what remains open to debate.</p></section>
-<section class="archive-section" aria-labelledby="archive-title"><div class="section-heading"><h2 id="archive-title">Published episodes</h2></div>
-<div class="archive-filters" role="group" aria-label="Filter episodes" hidden><button type="button" data-filter="all" aria-pressed="true">All episodes</button><button type="button" data-filter="document" aria-pressed="false">Documents</button><button type="button" data-filter="object" aria-pressed="false">Objects</button><button type="button" data-filter="place" aria-pressed="false">Places</button><button type="button" data-filter="person" aria-pressed="false">People</button><button type="button" data-filter="event" aria-pressed="false">Events</button></div><p class="sr-only" id="filter-status" role="status"></p>
+<section class="archive-intro">
+<h1 id="archive-title">Episode archive</h1>
+<p class="lead">Watch the films and trace their stories back to the original sources.</p></section>
+<section class="archive-section" aria-labelledby="archive-title">
+<div class="archive-tools" hidden>
+<label class="archive-search"><span class="sr-only">Search by title, subject or year</span>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input type="search" id="archive-query" placeholder="Search by title, subject or year" aria-controls="episode-grid"></label>
+<div class="archive-filters" role="group" aria-label="Filter episodes by subject">
+<button type="button" data-filter="all" aria-pressed="true">All episodes</button><button type="button" data-filter="document" aria-pressed="false">Documents</button><button type="button" data-filter="object" aria-pressed="false">Objects</button><button type="button" data-filter="place" aria-pressed="false">Places</button><button type="button" data-filter="person" aria-pressed="false">People</button><button type="button" data-filter="event" aria-pressed="false">Events</button></div>
+<div class="filter-summary"><p id="filter-status" role="status"></p><button type="button" id="clear-filters" hidden>Clear filters</button></div>
+</div>
 <div class="archive-grid" id="episode-grid">
 <article class="episode-card" data-kind="object">
 <a class="cover-link" href="../sources/lycurgus-cup/" tabindex="-1" aria-hidden="true"><img src="../assets/covers/lycurgus-cup.jpg" width="540" height="960" loading="lazy" alt=""></a>
